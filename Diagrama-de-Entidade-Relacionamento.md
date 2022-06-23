@@ -17,15 +17,6 @@
 ]
 ```
 
-## Tabela Categories:
-
-```json
-{
-  "id": 18,
-  "name": "News"
-}
-```
-
 ## Tabela BlogPosts:
 
 ```json
@@ -47,5 +38,15 @@
   "categoryId": 20 // Chave primária e estrangeira, referenciando o id da tabela `Categories`
 }
 ```
+
+## Tabela Categories:
+
+```json
+{
+  "id": 18,
+  "name": "News"
+}
+```
+
 &nbsp;
 > :information_source: _Os dados acima são fictícios, e estão aqui apenas como exemplo._
