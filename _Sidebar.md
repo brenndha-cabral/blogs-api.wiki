@@ -1,0 +1,1 @@
+[Home](https://github.com/brenndha-cabral/blogs-api/wiki)
