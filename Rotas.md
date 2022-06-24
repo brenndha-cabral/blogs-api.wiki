@@ -23,14 +23,14 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
 
      ```
 
-       ⚠️ O token anterior é fictício.
+       ⚠️ O token acima é fictício.
 
       </details>
       <details>
        
        <summary><h5>:red_circle: Retorno de erro | Status 400</h5></summary>
 
-       ###### Se a requisição não tiver todos os campos devidamente preenchidos(não pode haver campos em branco), o resultado retornado deverá ser conforme exibido abaixo
+       ###### Se a requisição não tiver todos os campos devidamente preenchidos (não pode haver campos em branco), o resultado retornado deverá ser conforme exibido abaixo
 
      ```json
 
