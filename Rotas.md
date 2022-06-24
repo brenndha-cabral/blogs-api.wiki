@@ -6,7 +6,7 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
 
 <summary><strong>:triangular_flag_on_post: Rotas POST | AUTH</strong></summary>
   
-  - `http://localhost:3000/auth`
+  - ####  `http://localhost:3000/auth`
   
     Autentica e autoriza as credenciais da pessoa usuária e possibilita acessar as demais rotas.
  
@@ -22,6 +22,8 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
        }
 
      ```
+
+       ⚠️ O token anterior é fictício.
 
       </details>
       <details>
@@ -55,13 +57,13 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
 
 <summary><strong>:triangular_flag_on_post: Rotas GET</strong></summary>
   
-  - `http://localhost:3000/user`
+  - ####  `http://localhost:3000/users`
   
-    Retorna com sucesso todas as pessoas usuárias cadastradas no banco de dados, com um status http `200`.
+    Retorna com sucesso todas as pessoas usuárias cadastradas no banco de dados.
  
       <details>
        
-       <summary><h5>:green_circle: Retorno esperado</h5></summary>
+       <summary><h5>:green_circle: Retorno de sucesso | Status 200</h5></summary>
 
      ```json
      [
@@ -71,19 +73,31 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
            "email": "lewishamilton@gmail.com",
            "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Lewis_Hamilton_2016_Malaysia_2.jpg"
        },
-       {
-           "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjp7ImlkIjo1LCJkaXNwbGF5TmFtZSI6InVzdWFyaW8gZGUgdGVzdGUiLCJlbWFpbCI6InRlc3RlQGVtYWlsLmNvbSIsImltYWdlIjoibnVsbCJ9LCJpYXQiOjE2MjAyNDQxODcsImV4cCI6MTYyMDY3NjE4N30.Roc4byj6mYakYqd9LTCozU1hd9k_Vw5IWKGL4hcCVG8"
-       }
 
        /* ... */
      ]
      ```
 
       </details>
+      <details>
+       
+       <summary><h5>:red_circle: Retorno de erro | Status 404</h5></summary>
+
+       ###### Se a requisição não trouxer nenhuma pessoa usuária, o resultado retornado deverá ser conforme exibido abaixo
+
+     ```json
+
+       {
+           "message": "Pessoas usuárias não encontradas. Por favor, tente novamente."
+       }
+
+     ```
+
+      </details>
  
  <hr />
 
-  - `http://localhost:3000/user/{id}`
+  - #### `http://localhost:3000/users/{id}`
   
     Retorna com sucesso a pessoa usuária cadastrada no banco de dados pelo `id`, com um status http `200`.
  
