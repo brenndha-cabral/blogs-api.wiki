@@ -10,3 +10,11 @@
 - [Tabela BlogPosts](https://github.com/brenndha-cabral/blogs-api/wiki/Diagrama-de-Entidade-Relacionamento#tabela-blogposts)
 - [Tabela PostsCategories](https://github.com/brenndha-cabral/blogs-api/wiki/Diagrama-de-Entidade-Relacionamento#tabela-postscategories)
 - [Tabela Categories](https://github.com/brenndha-cabral/blogs-api/wiki/Diagrama-de-Entidade-Relacionamento#tabela-categories)
+
+[Rotas](https://github.com/brenndha-cabral/blogs-api/wiki/Rotas)
+
+- [AUTH](https://github.com/brenndha-cabral/blogs-api/wiki/Rotas#auth)
+- [GET](https://github.com/brenndha-cabral/blogs-api/wiki/Rotas#get)
+- [POST](https://github.com/brenndha-cabral/blogs-api/wiki/Rotas#post)
+- [PUT](https://github.com/brenndha-cabral/blogs-api/wiki/Rotas#put)
+- [DELETE](https://github.com/brenndha-cabral/blogs-api/wiki/Rotas#delete)
