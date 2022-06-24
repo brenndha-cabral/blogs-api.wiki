@@ -55,7 +55,7 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
 
 <details>
 
-<summary><strong>:triangular_flag_on_post: Rotas GET</strong></summary>
+<summary id="get"><strong>:triangular_flag_on_post: Rotas GET</strong></summary>
   
   - ####  `http://localhost:3000/users`
   
@@ -120,27 +120,11 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
  
    // _Inserir conteúdo_
   
-  <details>
-
-  <summary><strong>:triangular_flag_on_post: Rotas PUT</strong></summary>
-
-    // _Inserir conteúdo_
-
-  </details>
-
 </details>
 
 <details>
 
-<summary><strong>:triangular_flag_on_post: Rotas POST</strong></summary>
-  
- // _Inserir conteúdo_
-
-</details>
-
-<details>
-
-<summary><strong>:triangular_flag_on_post: Rotas PUT</strong></summary>
+<summary id="post"><strong>:triangular_flag_on_post: Rotas POST</strong></summary>
   
   // _Inserir conteúdo_
 
@@ -148,7 +132,15 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
 
 <details>
 
-<summary><strong>:triangular_flag_on_post: Rotas DELETE</strong></summary>
+<summary id="put"><strong>:triangular_flag_on_post: Rotas PUT</strong></summary>
+  
+  // _Inserir conteúdo_
+
+</details>
+
+<details>
+
+<summary id="delete"><strong>:triangular_flag_on_post: Rotas DELETE</strong></summary>
   
   // _Inserir conteúdo_
 
