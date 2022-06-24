@@ -4,7 +4,7 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
 
 <details>
 
-<summary><strong>:triangular_flag_on_post: Rotas POST | AUTH</strong></summary>
+<summary id="auth"><strong>:triangular_flag_on_post: Rotas POST | AUTH</strong></summary>
   
   - ####  `http://localhost:3000/auth`
   
