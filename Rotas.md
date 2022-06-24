@@ -99,11 +99,11 @@ _Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticad
 
   - #### `http://localhost:3000/users/{id}`
   
-    Retorna com sucesso a pessoa usuária cadastrada no banco de dados pelo `id`, com um status http `200`.
+    Retorna com sucesso a pessoa usuária cadastrada no banco de dados pelo `id`.
  
        <details>
        
-       <summary><h5>:green_circle: Retorno esperado</h5></summary>
+       <summary><h5>:green_circle: Retorno esperado | Status 200</h5></summary>
 
      ```json
      {
