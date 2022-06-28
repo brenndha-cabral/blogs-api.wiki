@@ -1,12 +1,12 @@
 ## Rotas
 
-_Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticada e autorizada. Para isso é preciso fazer login na rota de autenticação (auth)._
+_Para acessar todas as rotas, é preciso que a pessoa usuária esteja autenticada e autorizada. Para isso é preciso fazer login na rota de autenticação._
 
 <details>
 
-<summary id="auth"><strong>:triangular_flag_on_post: Rotas POST | AUTH</strong></summary>
+<summary id="auth"><strong>:triangular_flag_on_post: Rotas POST | Login</strong></summary>
   
-  - ####  `http://localhost:3000/auth`
+  - ####  `http://localhost:3000/login`
   
     Autentica e autoriza as credenciais da pessoa usuária e possibilita acessar as demais rotas.
  
